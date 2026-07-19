@@ -1,2 +1,11 @@
 # A-high-low-number-guessing-game-with-AI
-- Player Mode: Pick a number ranging between 1 to 100, the computer picks a random number and the player guesses until it has been found. The game tells you if the number guessed is too high or too low
+A simple command-line game where the AI tries to guess a number you're thinking of by asking if its guess is too high or too low/
+
+## How it works
+1. Think of a number within a set range (e.g. 1-100)
+2. The AI makes a guess
+3. Tell it "Higher", "Lower", or "Correct"
+4. The AI narrows down its guess using your feedback until it finds your number
+
+## How to run
+
